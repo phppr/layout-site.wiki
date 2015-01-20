@@ -1,5 +1,3 @@
-#Wiki
-
 ##Como contribuir
 
 * Design(criação de layouts)
